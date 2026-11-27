@@ -1,0 +1,147 @@
+\documentclass[a4paper,9.5pt]{extarticle}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[scaled=0.92]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[top=0.7cm,bottom=0.5cm,left=1.5cm,right=1.5cm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{navy}{HTML}{1B2A41}
+\definecolor{accent}{HTML}{1272C4}
+\definecolor{muted}{HTML}{555555}
+\definecolor{rowgray}{HTML}{EEF1F5}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{leftmargin=1.0em,itemsep=0pt,parsep=0pt,topsep=1pt,partopsep=0pt,label={\color{accent}\textbullet}}
+
+% --- Titres de sections : majuscules, bleu marine, filet bleu ---
+\titleformat{\section}{\color{navy}\bfseries\large}{}{0em}{\MakeUppercase}[\vspace{-1pt}{\color{accent}\titlerule[0.9pt]}]
+\titlespacing*{\section}{0pt}{4pt}{2.5pt}
+
+% --- Commandes réutilisables ---
+\newcommand{\datetag}[1]{{\bfseries\small\color{accent}#1}}
+\newcommand{\entry}[4]{\textbf{#1}\hfill\datetag{#2}\\[-1pt]{\small\itshape\color{muted}#3 -- #4}\par}
+\newcommand{\project}[3]{\vspace{1pt}\textbf{#1}\hfill{\small\bfseries\itshape\color{accent}#2}\par\vspace{-0.5pt}#3}
+\newcommand{\tech}[1]{\item \textbf{Technologies :} #1}
+\newcommand{\skillrow}[2]{\textbf{#1} & #2\\}
+\newcommand{\edu}[4]{\textbf{#1}\hfill\datetag{#2}\\[-1pt]{\small\itshape\color{muted}#3 -- #4}\par\vspace{2pt}}
+
+\begin{document}
+
+% --- EN-TÊTE ---
+\noindent
+\begin{minipage}[c]{2.6cm}
+  \setlength{\fboxsep}{0pt}\setlength{\fboxrule}{1.6pt}
+  {\color{accent}\fbox{\includegraphics[width=2.45cm]{civi.png}}}
+\end{minipage}\hspace{0.45cm}%
+\begin{minipage}[c]{\dimexpr\textwidth-3.05cm\relax}
+  \resizebox{\linewidth}{!}{\color{navy}\bfseries Junior AI Developer | Machine Learning \& Data Science}\\[3pt]
+  {\color{accent}\bfseries\large YASSINE NMILA}\\[3pt]
+  {\small\textbf{Téléphone :} +212 6 46 82 95 23 \quad \textbf{Email :} \href{mailto:nmilayassine4@gmail.com}{\color{accent}nmilayassine4@gmail.com}\\[1pt]
+  \textbf{GitHub :} {\color{accent}Yassine Nmila} \quad \textbf{LinkedIn :} {\color{accent}Yassine Nmila} \quad \textbf{Localisation :} Maroc}
+\end{minipage}
+
+\section{Profil professionnel}
+\small
+Développeur informatique orienté Intelligence Artificielle, avec une solide pratique de Python pour l'analyse et la préparation des données, le Machine Learning et le Deep Learning. J'ai développé des modèles prédictifs et des projets de Computer Vision (classification et détection d'images), et intégré des solutions IA dans des applications. Profil junior, rigoureux et motivé.
+\normalsize
+
+\section{Compétences techniques}
+\rowcolors{1}{rowgray}{white}
+\renewcommand{\arraystretch}{1.04}
+\small
+\begin{tabularx}{\textwidth}{@{\hspace{3pt}}>{\raggedright\arraybackslash}p{3.7cm}X@{}}
+\skillrow{Programmation}{Python · SQL · JavaScript · TypeScript · PHP · C\#}
+\skillrow{Data Science \& Analysis}{Pandas · NumPy · Matplotlib · Seaborn · EDA · Data Cleaning · Data Preprocessing · Feature Engineering · Airflow/Apache}
+\skillrow{Machine Learning}{Scikit-learn · XGBoost · Logistic Regression · Decision Tree · Random Forest · KNN · SVM · K-Means · Gradient Boosting · GridSearchCV · Cross-Validation · Pipelines}
+\skillrow{Deep Learning \& Vision}{TensorFlow · Keras · CNN · Transfer Learning · Fine-Tuning · Inception / GoogleNet · OpenCV · YOLOv8 · Image Classification · Object Detection}
+\skillrow{Développement \& API}{Django · FastAPI · Streamlit · Laravel · Vue.js · Nuxt.js · React.js · REST API}
+\skillrow{Outils \& DevOps}{Git · GitHub · Docker · MLflow · Huggingface · Linux · Postman · Kubernetes}
+\end{tabularx}
+\normalsize
+\rowcolors{1}{}{}
+
+
+\section{Projets réalisés (9+)}
+\small
+
+\project{BrainScan AI}{Classification \& détection de tumeurs cérébrales}{%
+\begin{itemize}
+    \item Classification d'images IRM en quatre catégories (CNN, Inception / GoogleNet, Transfer Learning) et détection de tumeurs avec YOLOv8.
+    \tech{Python, TensorFlow, Keras, OpenCV, YOLOv8, Streamlit}
+\end{itemize}}
+
+\project{Student Mental Health Risk Prediction}{Projet de Machine Learning}{%
+\begin{itemize}
+    \item Préparation des données et classification multiclasses : Logistic Regression, SVM, Random Forest, XGBoost.
+    \item Optimisation avec GridSearchCV ; évaluation avec F1-score, Precision et Recall.
+    \tech{Python, Pandas, NumPy, Scikit-learn, XGBoost}
+\end{itemize}}
+
+\project{Weather Checker}{Data Engineering \& analyse des risques météorologiques}{%
+\begin{itemize}
+    \item Pipeline ETL (Bronze / Silver / Gold) : collecte via Open-Meteo API, nettoyage, validation et transformation des données météorologiques.
+    \item Calcul d'indicateurs et d'un Weather Risk Score (0--100), stockage PostgreSQL et orchestration quotidienne avec Airflow.
+    \tech{Python, Pandas, PostgreSQL, SQLAlchemy, Airflow, Streamlit, Docker}
+\end{itemize}}
+
+\project{Driver Station}{Projet de Machine Learning}{%
+\begin{itemize}
+    \item Prédiction du prix de vente de véhicules, optimisation par GridSearchCV, évaluation (MAE, RMSE, R\textsuperscript{2}).
+    \item Interface de prédiction avec Streamlit.
+    \tech{Python, Scikit-learn, XGBoost, Streamlit}
+\end{itemize}}
+
+\normalsize
+
+
+\section{Expérience professionnelle}
+\small
+\entry{Développeur Full-Stack (Stage)}{Mai 2026 -- Juin 2026}{LandMark Agency}{Oujda}
+\begin{itemize}
+  \item Conception et développement du module \textit{Time Management (Flow)} de l'application Aligno.
+  \item Gestion des templates, programmes personnalisés et blocs de temps.
+  \tech{Nuxt 4, Vue.js, TypeScript, Prisma ORM, PostgreSQL, Zod, Vitest}
+\end{itemize}
+\normalsize
+
+\section{Formation}
+\small
+\edu{Développeur Full-Stack / IA}{2025 -- Présent}{YouCode (UM6P)}{Safi}
+\edu{Technicien Spécialisé en Développement Informatique}{2023 -- 2025}{École de Management et Commerce International (EEMCI)}{Meknès}
+\edu{Baccalauréat -- Science de Gestion Comptable}{2020}{Lycée Technique Prince Moulay Abdellah}{Sidi Kacem}
+\vspace{-2pt}
+\normalsize
+
+\section{Formation complémentaire}
+\small
+\textbf{Data Science (formation / certification en cours) -- Cisco Academy} \hfill \datetag{En cours}\\[-1pt]
+{\color{muted}Data Analysis · Data Preprocessing · Exploratory Data Analysis · Machine Learning · Model Evaluation · Model Optimization}
+\normalsize
+
+\section{Compétences transversales}
+\small
+Travail en équipe · Communication · Autonomie · Créativité · Résolution de problèmes · Gestion du temps · Adaptabilité
+\normalsize
+
+\section{Langues}
+\small
+\textbf{Arabe :} maternelle\\ \textbf{Français :} avancé\\ \textbf{Anglais :} professionnel
+\normalsize
+
+\section{Centres d'intérêt}
+\rowcolors{1}{rowgray}{white}
+\small
+\begin{tabularx}{\textwidth}{@{\hspace{3pt}}>{\raggedright\arraybackslash}p{3.7cm}X@{}}
+\skillrow{Technologie}{Veille technologique IA · Machine Learning · Développement open-source}
+\skillrow{Sports \& loisirs}{Gymnastique · Cyclisme · Voyage}
+\end{tabularx}
+
+\end{document}
