@@ -1,0 +1,183 @@
+%% ============================================================
+%%  CV - Yassine NMILA - Développeur Full-Stack & IA
+%%  Compiler avec : pdflatex  (deux passes si besoin)
+%%  Photo : placer "1712-1760996382.jpg" dans le même dossier que ce fichier
+%% ============================================================
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{microtype}
+
+\usepackage[a4paper, left=1.4cm, right=1.4cm, top=0.8cm, bottom=0.6cm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage[colorlinks=true, linkcolor=secondary, urlcolor=secondary,
+            pdftitle={CV - Yassine NMILA}, pdfauthor={Yassine NMILA}]{hyperref}
+
+% --- Couleurs ---
+\definecolor{primary}{RGB}{30, 41, 59}
+\definecolor{secondary}{RGB}{14, 116, 190}
+\definecolor{textdark}{RGB}{45, 55, 72}
+\definecolor{muted}{RGB}{100, 116, 139}
+\definecolor{band}{RGB}{238, 244, 251}      % fond des lignes de tableau
+
+% --- Réglages généraux ---
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\linespread{1.0}
+
+% --- Titre de section ---
+\newcommand{\cvsection}[1]{%
+  \vspace*{5pt}%
+  {\large\bfseries\color{primary}\MakeUppercase{#1}}\par\vspace{-1pt}%
+  {\color{secondary}\rule{\linewidth}{0.9pt}}\par\vspace{2pt}%
+}
+
+% --- Listes (puces simples, compatibles ATS) ---
+\setlist[itemize]{leftmargin=1.1em, itemsep=0pt, topsep=1.5pt, parsep=0pt,
+                  label={\color{secondary}\textbullet}}
+
+% --- Entrée datée : \entry{Titre}{Dates}{Lieu} ---
+\newcommand{\entry}[3]{%
+  {\bfseries\color{primary} #1}\hfill{\small\bfseries\color{secondary} #2}\par
+  \if\relax\detokenize{#3}\relax\else\vspace{-1pt}{\small\itshape\color{muted} #3}\par\fi
+  \vspace{1pt}%
+}
+\newcommand{\tech}[1]{\textbf{\color{primary}Technologies:} #1}
+
+% --- Séparateur de mots-clés ---
+\newcommand{\sep}{\hspace{0.3em}{\color{secondary}$\cdot$}\hspace{0.3em}\penalty0\hspace{0pt}}
+
+% --- Tableaux à lignes alternées (compétences, intérêts) ---
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash\bfseries\color{primary}\strut}m{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash\strut}m{\dimexpr\linewidth-3.7cm-24pt\relax}}
+\newenvironment{skilltable}{%
+  \setlength{\tabcolsep}{6pt}\renewcommand{\arraystretch}{1.2}\small%
+  \rowcolors{1}{band}{white}%
+  \tabular{@{}L{3.7cm}Y@{}}%
+}{\endtabular}
+
+% --- Photo carrée (cadre de remplacement si le fichier est absent) ---
+\newcommand{\cvphoto}{%
+  \setlength{\fboxsep}{0pt}\setlength{\fboxrule}{2pt}%
+  \IfFileExists{1712-1760996382.jpg}{%
+    \fcolorbox{secondary}{white}{\includegraphics[width=2.7cm,height=2.7cm]{civi.png}}%
+  }{%
+    \fcolorbox{secondary}{band}{\rule{0pt}{2.7cm}\rule{2.7cm}{0pt}}%
+  }%
+}
+
+\begin{document}
+\color{textdark}
+
+% ============================================================
+%  EN-TÊTE
+% ============================================================
+\begin{minipage}[c]{0.20\textwidth}
+  \centering\cvphoto
+\end{minipage}\hfill
+\begin{minipage}[c]{0.77\textwidth}
+  \raggedright
+  {\fontsize{26}{30}\selectfont\bfseries\color{primary} Full-Stack \& AI Developer}\\[3pt]
+  {\Large\bfseries\color{secondary} YASSINE NMILA }\\[7pt]
+  {\small
+   \textbf{\color{primary}Phone:} +212\,6\,46\,82\,95\,23 \quad
+   \textbf{\color{primary}Email:} \href{mailto:nmilayassine4@gmail.com}{nmilayassine4@gmail.com}\\[3pt]
+   \textbf{\color{primary}GitHub:} \href{https://github.com}{Yassine Nmila} \quad
+   \textbf{\color{primary}LinkedIn:} \href{https://linkedin.com}{Yassine Nmila} \quad
+   \textbf{\color{primary}Location:} Morocco}
+\end{minipage}
+\vspace{2pt}
+
+% ============================================================
+%  PROFIL
+% ============================================================
+\cvsection{Professional Profile}
+Junior Full-Stack Developer, passionate about new technologies and driven by building real-world projects, I wish to put my skills in JavaScript, Python and PHP at the service of your company. Rigorous, curious and analytical, I am determined to take on new technical challenges, continuously develop my skills and contribute to designing reliable, high-performance and scalable web solutions.
+
+% ============================================================
+%  COMPÉTENCES TECHNIQUES
+% ============================================================
+\cvsection{Technical Skills}
+\begin{skilltable}
+  Backend      & Python (Django)\sep Next.js\sep Express.js\sep PHP (Laravel)\sep C\# (ASP.NET)\sep RESTful API\\
+  Frontend     & Vue.js\sep Nuxt.js\sep TailwindCSS\sep Bootstrap\sep React.js\sep TypeScript \\
+  Data         & MySQL\sep PostgreSQL\sep SQL Server\sep Prisma ORM\sep UML Modeling \\
+  DevOps \& Cloud & Docker\sep Git / GitHub\sep Apache\sep Nginx\sep AWS\sep Caddy\sep CI/CD \\
+  Quality \& Security & Unit testing (Vitest)\sep OWASP Security (XSS, SQLi, CSRF) \\
+  Methods \& Tools & Agile / Scrum\sep Jira\sep Trello\sep Postman\sep Swagger\sep PlantUML \\
+\end{skilltable}
+
+% ============================================================
+%  EXPÉRIENCE
+% ============================================================
+\cvsection{Professional Experience}
+\entry{Full-Stack Developer (Internship)}{May 2026 -- June 2026}{LandMark Agency -- Oujda}
+\begin{itemize}
+  \item Design and development of the \textit{Time Management (Flow)} module: dynamic management of stock and resources.
+  \item Implementation of key features: templates, custom programs and time blocks.
+  \item \tech{Nuxt 4, Vue.js, Prisma ORM, Zod, PostgreSQL, TypeScript, CI/CD, Vitest}
+\end{itemize}
+
+% ============================================================
+%  PROJETS
+% ============================================================
+\cvsection{Completed Projects (+9)}
+\entry{TeamBoard}{\textit{Enterprise management web application}}{}
+\begin{itemize}
+  \item Automation of internal communication and task tracking (multi-role hierarchical structure).
+  \item User and access management, dashboards and real-time announcements.
+  \item \tech{Laravel, Vue.js, PostgreSQL, Docker}
+\end{itemize}
+\vspace{3pt}
+\entry{Driver Station}{\textit{Machine Learning project}}{}
+\begin{itemize}
+  \item Predictive model for vehicle selling prices (exploratory data analysis, EDA).
+  \item Optimization with GridSearchCV, evaluation (MAE, RMSE, $R^2$) and Streamlit interface.
+  \item \tech{Python, Scikit-learn, XGBoost, Streamlit}
+\end{itemize}
+
+% ============================================================
+%  FORMATION
+% ============================================================
+\cvsection{Education}
+\entry{Full-Stack / AI Developer}{2025 -- Present}{YouCode (UM6P) -- Safi}
+\vspace{2pt}
+\entry{Specialized Technician in Software Development}{2023 -- 2025}{École de Management et Commerce International (EEMCI) -- Meknès}
+\vspace{2pt}
+% TODO : compléter l'année, l'établissement et la ville
+\entry{Baccalaureate - Accounting Management Sciences}{2020}{Lycee technique prince moulay abdelah -- Sidi Kacem}
+
+% ============================================================
+%  COMPÉTENCES TRANSVERSALES (rubrique à part)
+% ============================================================
+\cvsection{Soft Skills}
+Teamwork\sep Leadership\sep Communication\sep Creativity\sep
+\mbox{Problem solving}\sep Time management\sep Organization
+
+% ============================================================
+%  LANGUES (rubrique à part, sur une seule ligne)
+% ============================================================
+\cvsection{Languages}
+\textbf{\color{primary}Arabic:} native\sep
+\textbf{\color{primary}French:} advanced \sep 
+\textbf{\color{primary}English:} intermediate
+
+% ============================================================
+%  CENTRES D'INTÉRÊT
+% ============================================================
+\cvsection{Interests}
+\begin{skilltable}
+  Sports \& Hobbies & Cycling\sep Fishing\\
+  Technology        & AI technology watch\sep Open-source development \\
+\end{skilltable}
+
+\end{document}
