@@ -1,0 +1,384 @@
+% !TEX program = pdflatex
+% CV de Yassine NMILA
+% Compilation : pdflatex main-fr-advance.tex
+% Fichier photo facultatif : photo.jpg
+
+\documentclass[10pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+\frenchsetup{AutoSpacePunctuation=false}
+\usepackage[scaled=1]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+
+\usepackage[
+  a4paper,
+  left=39.69bp,
+  right=39.69bp,
+  top=0pt,
+  bottom=0pt
+]{geometry}
+
+\usepackage{graphicx,xcolor}
+\usepackage[
+  hidelinks,
+  pdftitle={CV - Yassine NMILA},
+  pdfauthor={Yassine NMILA}
+]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\topskip}{0pt}
+
+% ---------- Couleurs ----------
+\definecolor{dark}{HTML}{1E293B}
+\definecolor{body}{HTML}{2D3748}
+\definecolor{accent}{HTML}{0E74BE}
+\definecolor{muted}{HTML}{64748B}
+\definecolor{stripe}{HTML}{EEF4FB}
+
+% ---------- Liens ----------
+\newcommand{\githuburl}{https://github.com/Yassinenmila/}
+\newcommand{\linkedinurl}{https://www.linkedin.com/in/yassine-nmila/}
+
+% ---------- Tailles ----------
+\newcommand{\fbody}{\fontsize{10}{12}\selectfont}
+\newcommand{\fsmall}{\fontsize{9}{11}\selectfont}
+\newcommand{\fsection}{\fontsize{12}{14.4}\selectfont}
+
+% ---------- Mise en page ----------
+\newcommand{\Ligne}[2]{%
+  \par\nointerlineskip\vskip#1\relax
+  \hbox to\textwidth{\smash{#2}\hss}%
+  \nointerlineskip
+}
+
+\newcommand{\Para}[3]{%
+  \Ligne{#1}{%
+    \parbox[t]{\textwidth}{%
+      \leavevmode
+      \fbody
+      \fontsize{10}{11.955bp}\selectfont
+      \color{body}\ignorespaces#3%
+    }%
+  }%
+  \vskip#2\relax
+}
+
+\newcommand{\Section}[2]{%
+  \Ligne{#1}{\fsection\bfseries\color{dark}#2}%
+  \Ligne{10.51bp}{\color{accent}\rule{\textwidth}{0.9bp}}%
+}
+
+\newcommand{\Row}[4]{%
+  \Ligne{#2}{%
+    \fsmall
+    \rlap{%
+      \hskip-5.98bp
+      {\color{#1}\vrule width 515.9bp height 9.21bp depth 3.94bp}%
+    }%
+    \rlap{\bfseries\color{dark}#3}%
+    \hskip116.83bp{\color{body}#4}%
+  }%
+}
+
+\newcommand{\s}{ {\color{accent}$\cdot$} }
+
+\newcommand{\Job}[3]{%
+  \Ligne{#1}{%
+    \hbox to\textwidth{%
+      \fbody\bfseries\color{dark}#2\hfil
+      \fsmall\color{accent}#3%
+    }%
+  }%
+}
+
+\newcommand{\Lieu}[1]{%
+  \Ligne{10.96bp}{\fsmall\itshape\color{muted}#1}%
+}
+
+% Puces avec retour à la ligne : la hauteur des lignes en plus est réservée
+\newsavebox{\boitepuce}
+\newcounter{lignespuce}
+\newcommand{\Puce}[2]{%
+  \sbox{\boitepuce}{%
+    \begin{minipage}[t]{\dimexpr\textwidth-10.95bp\relax}%
+      \leavevmode\fbody\fontsize{10}{11.955bp}\selectfont
+      \color{body}\raggedright\ignorespaces#2\par
+      \setcounter{lignespuce}{\prevgraf}%
+    \end{minipage}%
+  }%
+  \Ligne{#1}{%
+    \hskip2.49bp
+    \rlap{\color{accent}\textbullet}%
+    \hskip8.46bp
+    \usebox{\boitepuce}%
+  }%
+  \vskip\dimexpr 11.955bp*(\value{lignespuce}-1)\relax
+}
+
+\newcommand{\Tech}[1]{%
+  {\bfseries\color{dark}Technologies :} #1%
+}
+
+\begin{document}
+
+% ================= EN-TÊTE =================
+
+\vbox to 0pt{%
+  \kern22.68bp
+  \hbox{%
+    \hskip11.33bp
+    {\color{accent}\vrule width 80.5bp height 80.5bp}%
+    \hskip-78.51bp
+    \raisebox{1.99bp}{%
+      \IfFileExists{civi.png}{%
+        \includegraphics[
+          width=76.52bp,
+          height=76.52bp
+        ]{civi.png}%
+      }{%
+        \colorbox{stripe}{%
+          \rule{76.52bp}{76.52bp}%
+        }%
+      }%
+    }%
+  }%
+  \vss
+}
+
+\nointerlineskip
+
+\Ligne{44.5bp}{%
+  \hskip115.88bp
+  \fontsize{25.9}{30}\selectfont
+  \bfseries\color{dark}
+  Développeur Full-Stack \& IA
+}
+
+\Ligne{18.8bp}{%
+  \hskip115.41bp
+  \fontsize{14.35}{17}\selectfont
+  \bfseries\color{accent}
+  YASSINE NMILA
+}
+
+\Ligne{15.5bp}{%
+  \hskip115.6bp\fsmall
+  {\bfseries\color{dark}Téléphone :}
+  {\color{body}+212 6 46 82 95 23}%
+  \hskip13bp
+  {\bfseries\color{dark}Email :}
+  \href{mailto:nmilayassine4@gmail.com}
+  {\color{accent}nmilayassine4@gmail.com}
+}
+
+\Ligne{12.3bp}{%
+  \hskip115.88bp\fsmall
+  {\bfseries\color{dark}GitHub :}
+  \href{\githuburl}{\color{accent}Yassine Nmila}%
+  \hskip13bp
+  {\bfseries\color{dark}LinkedIn :}
+  \href{\linkedinurl}{\color{accent}Yassine Nmila}%
+  \hskip13bp
+  {\bfseries\color{dark}Localisation :}
+  {\color{body}Maroc}
+}
+
+\Ligne{12.3bp}{%
+  \hskip115.88bp\fsmall
+  {\bfseries\color{accent}Disponible immédiatement}%
+  \hskip13bp
+  {\bfseries\color{dark}Mobilité :}
+  {\color{body}Nationale et internationale}
+}
+
+% ================= PROFIL =================
+
+\Section{16.47bp}{PROFIL PROFESSIONNEL}
+
+\Para{14.4bp}{35.87bp}{%
+Développeur Full-Stack junior, passionné par les nouvelles
+technologies et motivé par la réalisation de projets concrets,
+je souhaite mettre mes compétences en JavaScript, Python et PHP
+au service de votre entreprise. Rigoureux, curieux et doté
+d'un esprit d'analyse, je suis déterminé à relever de nouveaux
+défis techniques et à contribuer à la conception de solutions
+web fiables, performantes et évolutives.
+}
+
+% ================= COMPÉTENCES =================
+
+
+\Section{19.14bp}{COMPÉTENCES TECHNIQUES}
+
+\Row{stripe}{12.65bp}{Langages}{%
+Python 3.15\s JavaScript (ES6+)\s TypeScript 7\s
+PHP 8.5\s C\#
+}
+
+\Row{white}{13.15bp}{Backend}{%
+Django 5.1\s Laravel 12\s
+Express.js 5\s Next.js 16\s ASP.NET Core 10\s API REST
+}
+
+\Row{stripe}{13.15bp}{Frontend}{%
+Vue.js 3.5\s Nuxt.js 4\s React.js 19\s
+Tailwind CSS 4.3\s Bootstrap 5.3\s Twig
+}
+
+\Row{white}{13.15bp}{Données}{%
+MySQL 8.4\s PostgreSQL 19\s
+SQL Server\s Prisma ORM
+}
+
+\Row{stripe}{13.15bp}{DevOps \& Cloud}{%
+Docker\s Git / GitHub\s Apache 2.4\s Nginx 1.x\s
+AWS\s Caddy 2\s CI/CD
+}
+
+\Row{white}{13.15bp}{Qualité \& sécurité}{%
+Vitest 4\s OWASP (XSS, SQLi, CSRF)
+}
+
+\Row{stripe}{13.15bp}{Méthodes \& outils}{%
+Agile / Scrum\s Jira\s Trello\s
+Postman\s Swagger\s PlantUML
+}
+
+% ================= EXPÉRIENCE =================
+
+\Section{20.99bp}{EXPÉRIENCE PROFESSIONNELLE}
+
+
+% -------- LANDMARK AGENCY --------
+
+\Job{14.39bp}
+{Développeur Full-Stack (Stage)}
+{Mai 2026 -- Juil 2026}
+
+\Lieu{LandMark Agency -- Oujda}
+
+\Puce{16.53bp}{%
+Conception et développement du module
+\textit{Time Management (Flow)} :
+gestion dynamique des stocks et des ressources.
+}
+
+\Puce{11.96bp}{%
+Implémentation des fonctionnalités clés :
+templates, programmes personnalisés et blocs de temps.
+}
+
+\Puce{11.95bp}{%
+\Tech{Nuxt.js 4, Vue.js 3, Prisma ORM 7,
+Zod 4, PostgreSQL 18, TypeScript 5.x, Vitest 4, CI/CD}
+}
+
+% -------- GENERATION NT --------
+
+\Job{16.5bp}
+{Développeur Full-Stack (Stage)}
+{Avril 2025 -- Mai 2025}
+
+\Lieu{Génération NT}
+
+\Puce{16.53bp}{%
+Participation au développement d'\textit{Educripto},
+une application web de gestion complète du système scolaire.
+}
+
+\Puce{11.96bp}{%
+Gestion des étudiants, professeurs et administrateurs,
+suivi des absences, gestion des notes et des bulletins scolaires.
+}
+
+\Puce{11.95bp}{%
+\Tech{Python 3.x, Django 5.1, Bootstrap 5.3,
+Twig 3.x, Git, GitHub}
+}
+
+
+% ================= PROJETS =================
+
+\Section{22.84bp}{PROJETS RÉALISÉS (+9)}
+
+\Job{14.4bp}
+{TeamBoard}
+{\itshape Application web de gestion d'entreprise}
+
+\Puce{16.53bp}{%
+Automatisation de la communication interne et du suivi
+des tâches (structure hiérarchique multi-rôles).
+}
+
+\Puce{11.95bp}{%
+Gestion des utilisateurs et des accès,
+tableaux de bord et annonces en temps réel.
+}
+
+\Puce{11.96bp}{%
+\Tech{Laravel 13 , Vue.js 3,
+PostgreSQL 17, Docker}
+}
+
+\Job{18.52bp}
+{Driver Station}
+{\itshape Projet de Machine Learning}
+
+\Puce{16.53bp}{%
+Modèle prédictif du prix de vente de véhicules
+(analyse exploratoire EDA).
+}
+
+\Puce{11.95bp}{%
+Optimisation par GridSearchCV, évaluation
+(MAE, RMSE, $R^2$) et interface Streamlit.
+}
+
+\Puce{11.96bp}{%
+\Tech{Python 3.x, Scikit-learn, XGBoost, Streamlit}
+}
+
+% ================= FORMATION =================
+
+\Section{20.51bp}{FORMATION}
+
+\Job{14.39bp}
+{Développeur Full-Stack / IA}
+{2025 -- Présent}
+
+\Lieu{YouCode (UM6P) -- Safi}
+
+\Job{14.94bp}
+{Technicien Spécialisé en Développement Informatique}
+{2023 -- 2025}
+
+\Lieu{École de Management et Commerce International (EEMCI) -- Meknès}
+
+% ================= COMPÉTENCES TRANSVERSALES =================
+
+\Section{19.92bp}{COMPÉTENCES TRANSVERSALES}
+
+\Para{14.4bp}{11.95bp}{%
+Travail en équipe\s Leadership\s Communication\s
+Créativité\s Résolution de problèmes\s
+Gestion du temps\s Organisation
+}
+
+% ================= LANGUES =================
+
+\Section{16.94bp}{LANGUES}
+
+\Ligne{14.4bp}{%
+\fbody\color{body}
+{\bfseries\color{dark}Arabe :} maternelle
+\s
+{\bfseries\color{dark}Français :} avancé
+\s
+{\bfseries\color{dark}Anglais :} professionnel
+}
+
+\end{document}

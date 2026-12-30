@@ -1,10 +1,10 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.11.13)  16 NOV 2026 09:32
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.12.25)  25 DEC 2026 14:12
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**/home/yassine/Documents/CIVI/AI.tex
-(/home/yassine/Documents/CIVI/AI.tex
+**/home/yassinenmila/Documents/CIVI/AI.tex
+(/home/yassinenmila/Documents/CIVI/AI.tex
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
 (/usr/share/texmf-dist/tex/latex/extsizes/extarticle.cls
@@ -368,14 +368,14 @@ Package rerunfilecheck Info: File `AI.out' has not changed.
  ) 
 Here is how much of TeX's memory you used:
  10622 strings out of 469486
- 162583 string characters out of 5469657
- 615630 words of memory out of 5000000
+ 162598 string characters out of 5469657
+ 616630 words of memory out of 5000000
  39146 multiletter control sequences out of 15000+600000
  652650 words of font info for 65 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
- 75i,9n,83p,449b,440s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,9n,83p,454b,440s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></usr/share/texmf-dist/fonts/type1/urw/helvetic/uhvbo8a.pfb></usr/share/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb></usr/share/texmf-dist/fonts/type1/urw/helvetic/uhvro8a.pfb>
-Output written on AI.pdf (1 page, 3091924 bytes).
+Output written on AI.pdf (1 page, 3091940 bytes).
 PDF statistics:
  75 PDF objects out of 1000 (max. 8388607)
  62 compressed objects within 1 object stream
