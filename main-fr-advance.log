@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.12.25)  25 DEC 2026 12:02
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.12.25)  31 DEC 2026 10:07
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -321,11 +321,11 @@ Package hyperref Info: Link coloring OFF on input line 126.
 \@outlinefile=\write3
 \openout3 = `main-fr-advance.out'.
 
-<civi.png, id=4, 1258.7025pt x 1258.7025pt>
+<civi.png, id=36, 702.625pt x 702.625pt>
 File: civi.png Graphic file (type png)
 <use civi.png>
 Package pdftex.def Info: civi.png  used on input line 147.
-(pdftex.def)             Requested size: 76.80571pt x 76.80571pt.
+(pdftex.def)             Requested size: 76.80653pt x 76.80653pt.
 LaTeX Font Info:    Font shape `T1/phv/m/n' will be
 (Font)              scaled to size 25.9pt on input line 159.
 LaTeX Font Info:    Font shape `T1/phv/b/n' will be
@@ -377,22 +377,53 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
-Package rerunfilecheck Info: File `main-fr-advance.out' has not changed.
-(rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
+
+
+Package rerunfilecheck Warning: File `main-fr-advance.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+Package rerunfilecheck Info: Checksums for `main-fr-advance.out':
+(rerunfilecheck)             Before: 171336559CE3BB5BF72728691C161604;1103
+(rerunfilecheck)             After:  D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 11587 strings out of 469486
- 182675 string characters out of 5469657
- 628600 words of memory out of 5000000
- 40118 multiletter control sequences out of 15000+600000
+ 11604 strings out of 469486
+ 182837 string characters out of 5469657
+ 628614 words of memory out of 5000000
+ 40127 multiletter control sequences out of 15000+600000
  664146 words of font info for 71 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
  75i,6n,79p,271b,452s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+pdfTeX warning (dest): name{section.8} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{section.7} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{section.6} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{section.5} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{section.4} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{section.3} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{section.2} has been referenced but does not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{section.1} has been referenced but does not exist, replaced by a fixed one
+
 </usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/share/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></usr/share/texmf-dist/fonts/type1/urw/helvetic/uhvbo8a.pfb></usr/share/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb></usr/share/texmf-dist/fonts/type1/urw/helvetic/uhvro8a.pfb>
-Output written on main-fr-advance.pdf (1 page, 3120970 bytes).
+Output written on main-fr-advance.pdf (1 page, 480200 bytes).
 PDF statistics:
- 58 PDF objects out of 1000 (max. 8388607)
- 37 compressed objects within 1 object stream
- 2 named destinations out of 1000 (max. 500000)
- 6 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 93 PDF objects out of 1000 (max. 8388607)
+ 72 compressed objects within 1 object stream
+ 10 named destinations out of 1000 (max. 500000)
+ 70 words of extra memory for PDF output out of 10000 (max. 10000000)
 
