@@ -1,9 +1,9 @@
-\documentclass[a4paper,9.5pt]{extarticle}
+\documentclass[a4paper,10pt]{extarticle}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage[scaled=0.92]{helvet}
 \renewcommand{\familydefault}{\sfdefault}
-\usepackage[top=0.7cm,bottom=0.5cm,left=1.5cm,right=1.5cm]{geometry}
+\usepackage[top=0.7cm,bottom=0.5cm,left=1.1cm,right=1.1cm]{geometry}
 \usepackage[table]{xcolor}
 \usepackage{graphicx}
 \usepackage{enumitem}
@@ -23,7 +23,7 @@
 
 % --- Titres de sections : majuscules, bleu marine, filet bleu ---
 \titleformat{\section}{\color{navy}\bfseries\large}{}{0em}{\MakeUppercase}[\vspace{-1pt}{\color{accent}\titlerule[0.9pt]}]
-\titlespacing*{\section}{0pt}{4pt}{2.5pt}
+\titlespacing*{\section}{0pt}{3pt}{2pt}
 
 % --- Commandes réutilisables ---
 \newcommand{\datetag}[1]{{\bfseries\small\color{accent}#1}}
@@ -37,15 +37,16 @@
 
 % --- EN-TÊTE ---
 \noindent
-\begin{minipage}[c]{2.6cm}
-  \setlength{\fboxsep}{0pt}\setlength{\fboxrule}{1.6pt}
-  {\color{accent}\fbox{\includegraphics[width=2.45cm]{civi.png}}}
-\end{minipage}\hspace{0.45cm}%
 \begin{minipage}[c]{\dimexpr\textwidth-3.05cm\relax}
   \resizebox{\linewidth}{!}{\color{navy}\bfseries Junior AI Developer | Machine Learning \& Data Science}\\[3pt]
   {\color{accent}\bfseries\large YASSINE NMILA}\\[3pt]
   {\small\textbf{Téléphone :} +212 6 46 82 95 23 \quad \textbf{Email :} \href{mailto:nmilayassine4@gmail.com}{\color{accent}nmilayassine4@gmail.com}\\[1pt]
-  \textbf{GitHub :} {\color{accent}Yassine Nmila} \quad \textbf{LinkedIn :} {\color{accent}Yassine Nmila} \quad \textbf{Localisation :} Maroc}
+  \textbf{GitHub :} \href{https://github.com/Yassinenmila/}{\color{accent}Yassine Nmila} \quad \textbf{LinkedIn :} \href{https://www.linkedin.com/in/yassine-nmila/}{\color{accent}Yassine Nmila} \quad \textbf{Localisation :} Maroc\\[1pt]
+  {\bfseries\color{accent}Disponible immédiatement} \quad \textbf{Mobilité :} Nationale et internationale}
+\end{minipage}\hspace{0.45cm}%
+\begin{minipage}[c]{2.6cm}
+  \setlength{\fboxsep}{0pt}\setlength{\fboxrule}{1.6pt}
+  {\color{accent}\fbox{\includegraphics[width=2.45cm]{civi.png}}}
 \end{minipage}
 
 \section{Profil professionnel}
@@ -55,14 +56,14 @@ Développeur informatique orienté Intelligence Artificielle, avec une solide pr
 
 \section{Compétences techniques}
 \rowcolors{1}{rowgray}{white}
-\renewcommand{\arraystretch}{1.04}
+\renewcommand{\arraystretch}{1.0}
 \small
 \begin{tabularx}{\textwidth}{@{\hspace{3pt}}>{\raggedright\arraybackslash}p{3.7cm}X@{}}
-\skillrow{Programmation}{Python 3 · SQL · JavaScript (ES6)· TypeScript · PHP 8.5 · C\#}
-\skillrow{Data Science \& Analysis}{Pandas · NumPy · Matplotlib · Seaborn · EDA · Data Cleaning · Data Preprocessing · Feature Engineering · Airflow/Apache}
+\skillrow{Programmation}{Python 3.15 · SQL · JavaScript (ES6+) · TypeScript 7 · PHP 8.5 · Java 25 · C\#}
+\skillrow{Data Science \& Analysis}{Pandas · NumPy · Matplotlib · Seaborn · EDA · Data Cleaning · Data Preprocessing · Feature Engineering · Apache Airflow}
 \skillrow{Machine Learning}{Scikit-learn · XGBoost · Logistic Regression · Decision Tree · Random Forest · KNN · SVM · K-Means · Gradient Boosting · GridSearchCV · Cross-Validation · Pipelines}
-\skillrow{Deep Learning \& Vision}{TensorFlow · Keras · CNN · Transfer Learning · Fine-Tuning · Inception / GoogleNet · OpenCV · YOLOv8 · Image Classification · Object Detection}
-\skillrow{Développement \& API}{Django  · FastAPI · Streamlit · Laravel · Vue.js · Nuxt.js · React.js · REST API}
+\skillrow{Deep Learning \& Vision}{TensorFlow · Keras · CNN · Transfer Learning · Fine-Tuning · InceptionV3 / GoogLeNet · OpenCV · YOLOv8 · Image Classification · Object Detection}
+\skillrow{Développement \& API}{Django 5.1 · FastAPI · Spring Boot 4.2 · Streamlit · Laravel 12 · Vue.js 3.5 · Nuxt.js 4 · React.js 19 · REST API}
 \skillrow{Outils \& DevOps}{Git · GitHub · Docker · MLflow · Huggingface · Linux · Postman · Kubernetes}
 \end{tabularx}
 \normalsize
@@ -74,7 +75,7 @@ Développeur informatique orienté Intelligence Artificielle, avec une solide pr
 
 \project{BrainScan AI}{Classification \& détection de tumeurs cérébrales}{%
 \begin{itemize}
-    \item Classification d'images IRM en quatre catégories (CNN, Inception / GoogleNet, Transfer Learning) et détection de tumeurs avec YOLOv8.
+    \item Classification d'images IRM en quatre catégories (CNN, InceptionV3, Transfer Learning) avec une accuracy de 91,38\,\% sur le jeu de test ; exploration de YOLOv8 pour la détection de tumeurs.
     \tech{Python, TensorFlow, Keras, OpenCV, YOLOv8, Streamlit}
 \end{itemize}}
 
@@ -108,7 +109,13 @@ Développeur informatique orienté Intelligence Artificielle, avec une solide pr
 \begin{itemize}
   \item Conception et développement du module \textit{Time Management (Flow)} de l'application Aligno.
   \item Gestion des templates, programmes personnalisés et blocs de temps.
-  \tech{Nuxt 4, Vue.js, TypeScript, Prisma ORM, PostgreSQL, Zod, Vitest}
+  \tech{Nuxt.js 4, Vue.js 3, TypeScript 5.x, Prisma ORM 7, PostgreSQL 18, Zod 4, Vitest 4}
+\end{itemize}
+\vspace{1pt}
+\entry{Développeur Full-Stack (Stage)}{Avril 2025 -- Mai 2025}{Génération NT}{Educripto}
+\begin{itemize}
+  \item Participation au développement d'une application web de gestion scolaire : étudiants, professeurs, absences, notes et bulletins.
+  \tech{Python 3.x, Django 5.1, Bootstrap 5.3, Twig 3.x, Git, GitHub}
 \end{itemize}
 \normalsize
 
@@ -122,8 +129,9 @@ Développeur informatique orienté Intelligence Artificielle, avec une solide pr
 
 \section{Formation complémentaire}
 \small
-\textbf{Data Science (formation / certification en cours) -- Cisco Academy} \hfill \datetag{En cours}\\[-1pt]
-{\color{muted}Data Analysis · Data Preprocessing · Exploratory Data Analysis · Machine Learning · Model Evaluation · Model Optimization}
+\textbf{Data Science Essentials -- Cisco Networking Academy} \hfill \datetag{Obtenue le 21 novembre 2026}\\[-1pt]
+{\color{muted}Data Analysis · Data Preprocessing · Exploratory Data Analysis · Machine Learning · Model Evaluation · Model Optimization}\par\vspace{1.5pt}
+\textbf{Azure AI Fundamentals (AI-901) -- Microsoft} \hfill \datetag{En cours de préparation}
 \normalsize
 
 \section{Compétences transversales}
@@ -133,15 +141,7 @@ Travail en équipe · Communication · Autonomie · Créativité · Résolution 
 
 \section{Langues}
 \small
-\textbf{Arabe :} maternelle\\ \textbf{Français :} avancé\\ \textbf{Anglais :} professionnel
+\textbf{Arabe :} maternelle · \textbf{Français :} avancé · \textbf{Anglais :} professionnel
 \normalsize
-
-\section{Centres d'intérêt}
-\rowcolors{1}{rowgray}{white}
-\small
-\begin{tabularx}{\textwidth}{@{\hspace{3pt}}>{\raggedright\arraybackslash}p{3.7cm}X@{}}
-\skillrow{Technologie}{Veille technologique IA · Machine Learning · Développement open-source}
-\skillrow{Sports \& loisirs}{Gymnastique · Cyclisme · Voyage}
-\end{tabularx}
 
 \end{document}
